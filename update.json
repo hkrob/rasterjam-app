@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2",
-  "file": "rasterjam-1.2.apk",
-  "size": 2747215,
-  "sha256": "1815b7837b760d37db931321efb13ec4d99356cce0461fe656c427d7779d6791",
-  "notes": "New effects, shockwaves, shake to scatter, automatic updates"
+  "versionCode": 6,
+  "versionName": "1.4",
+  "file": "rasterjam-1.4.apk",
+  "size": 2796169,
+  "sha256": "34636302b85230ee629682c1e7d0057d2146973246e74dd734f8f8e757b3aaea",
+  "notes": "Instruments, band mode, loops, ball game, microphone mode, video clips. Tap with two fingers!"
 }
